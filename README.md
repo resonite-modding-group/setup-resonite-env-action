@@ -1,9 +1,9 @@
 # Setup Resonite Environment Action
-Github action to setup Resonite for building plugins and mods.
+GitHub action to setup a Resonite environment for building plugins and mods.
 
 - Downloads and caches Resonite using steamcmd.
 - Creates `/Libraries` where plugins can be placed or built to.
-- Sets up .Net 10.
+- Sets up .Net 11.
 
 ## Usage
 
@@ -11,7 +11,7 @@ Github action to setup Resonite for building plugins and mods.
 ```yml
 - name: Setup build environment
   id: build-env
-  uses: resonite-modding-group/setup-resonite-env-action@v0.2.0
+  uses: resonite-modding-group/setup-resonite-env-action@v0.2.2
   with:
     steam-user: ${{ secrets.STEAMUSER }}
     steam-password: ${{ secrets.STEAMPASS }}
@@ -21,7 +21,7 @@ Github action to setup Resonite for building plugins and mods.
 ```yml
 - name: Setup build environment for headless branch
   id: build-env
-  uses: resonite-modding-group/setup-resonite-env-action@v0.2.0
+  uses: resonite-modding-group/setup-resonite-env-action@v0.2.2
   with:
     steam-user: ${{ secrets.STEAMUSER }}
     steam-password: ${{ secrets.STEAMPASS }}
